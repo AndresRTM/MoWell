@@ -178,7 +178,8 @@ namespace MoWell.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("UserId");
+                    b.HasIndex("UserId", "DateTime")
+                        .HasDatabaseName("HealthLog_UserId_DateTime");
 
                     b.ToTable("HealthLogs");
                 });
